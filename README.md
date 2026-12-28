@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3904-smallest-stable-index-ii](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/3904-smallest-stable-index-ii) |
 | [3912-valid-elements-in-an-array](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/3912-valid-elements-in-an-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/4056-number-of-intersecting-interval-pairs-i) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/3364-minimum-positive-sum-subarray) |
 | [3788-maximum-score-of-a-split](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/3788-maximum-score-of-a-split) |
 | [3904-smallest-stable-index-ii](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pvasB0-baymax/DSA-Solving/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Divide and Conquer
 |  |
 | ------- |
